@@ -177,8 +177,8 @@ using System.Text;
 
 //---------------------------------------------------------------------------------------------------------------------------
 
-[assembly: AssemblyVersion("4.5")] //This one defines the version on screen use first two digits (Major, Minor)
-[assembly: AssemblyFileVersion("1.0")] //this one defines the folder used to save data in the registry
+[assembly: AssemblyVersion("5.0")] //This one defines the version on screen use first two digits (Major, Minor)
+[assembly: AssemblyFileVersion("5.0")] //this one defines the folder used to save data in the registry
 
 namespace InvoiceDuplicate
 {
