@@ -1,0 +1,10 @@
+<Config>
+	<Debug>False</Debug> <!-- set to true to get more debug output -->
+
+	<!-- Determine if all commission in original voucher should be set to zero when converting to a sale-->
+	<ZeroOutCommission>True</ZeroOutCommission>
+	
+	<!--Interface letter this should be single capital letter between A-H-->
+	<DestinationInterface>A</DestinationInterface>
+	
+</Config>
